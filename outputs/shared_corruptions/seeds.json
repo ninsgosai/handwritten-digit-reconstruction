@@ -1,0 +1,32 @@
+{
+  "gaussian_0.3": {
+    "kind": "gaussian",
+    "level": 0.3,
+    "seed": 8301
+  },
+  "gaussian_0.5": {
+    "kind": "gaussian",
+    "level": 0.5,
+    "seed": 8501
+  },
+  "gaussian_0.7": {
+    "kind": "gaussian",
+    "level": 0.7,
+    "seed": 8701
+  },
+  "salt_pepper_0.05": {
+    "kind": "salt_pepper",
+    "level": 0.05,
+    "seed": 9051
+  },
+  "salt_pepper_0.10": {
+    "kind": "salt_pepper",
+    "level": 0.1,
+    "seed": 9101
+  },
+  "salt_pepper_0.25": {
+    "kind": "salt_pepper",
+    "level": 0.25,
+    "seed": 9251
+  }
+}

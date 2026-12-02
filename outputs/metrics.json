@@ -1,0 +1,393 @@
+{
+  "models": {
+    "vanilla_latent32": {
+      "latent_dim": 32,
+      "best_epoch": 49,
+      "best_validation_loss": 0.00712773204985119,
+      "training_minutes": 9.08835,
+      "clean_test_mse_per_pixel": 0.006956839002668858,
+      "clean_test_psnr_mean_per_image_db": 22.5186710357666,
+      "clean_test_ssim_mean_per_image": 0.9397484660148621,
+      "per_digit_clean_mse": {
+        "0": 0.007450630888342857,
+        "1": 0.0019218334928154945,
+        "2": 0.009723937138915062,
+        "3": 0.007823195308446884,
+        "4": 0.006863623857498169,
+        "5": 0.008640575222671032,
+        "6": 0.0073502929881215096,
+        "7": 0.005278683267533779,
+        "8": 0.009852049872279167,
+        "9": 0.005587246734648943
+      },
+      "noisy": {
+        "gaussian_0.3": {
+          "mse_per_pixel": 0.051484569907188416,
+          "psnr_mean_per_image_db": 13.023143768310547,
+          "ssim_mean_per_image": 0.4423638582229614,
+          "input_psnr_mean_per_image_db": 13.32565975189209,
+          "psnr_improvement_mean_per_image_db": -0.3025142550468445,
+          "input_ssim_mean_per_image": 0.3071827292442322
+        },
+        "gaussian_0.5": {
+          "mse_per_pixel": 0.090446837246418,
+          "psnr_mean_per_image_db": 10.543193817138672,
+          "ssim_mean_per_image": 0.28711211681365967,
+          "input_psnr_mean_per_image_db": 9.377464294433594,
+          "psnr_improvement_mean_per_image_db": 1.1657298803329468,
+          "input_ssim_mean_per_image": 0.21078617870807648
+        },
+        "gaussian_0.7": {
+          "mse_per_pixel": 0.1184169203042984,
+          "psnr_mean_per_image_db": 9.347673416137695,
+          "ssim_mean_per_image": 0.23785051703453064,
+          "input_psnr_mean_per_image_db": 7.424864768981934,
+          "psnr_improvement_mean_per_image_db": 1.9228087663650513,
+          "input_ssim_mean_per_image": 0.15154479444026947
+        },
+        "salt_pepper_0.05": {
+          "mse_per_pixel": 0.014841900207102299,
+          "psnr_mean_per_image_db": 18.65121078491211,
+          "ssim_mean_per_image": 0.8570695519447327,
+          "input_psnr_mean_per_image_db": 16.299861907958984,
+          "psnr_improvement_mean_per_image_db": 2.351348400115967,
+          "input_ssim_mean_per_image": 0.5820556879043579
+        },
+        "salt_pepper_0.10": {
+          "mse_per_pixel": 0.02468525990843773,
+          "psnr_mean_per_image_db": 16.36007308959961,
+          "ssim_mean_per_image": 0.7568122148513794,
+          "input_psnr_mean_per_image_db": 13.222801208496094,
+          "psnr_improvement_mean_per_image_db": 3.1372716426849365,
+          "input_ssim_mean_per_image": 0.4145835041999817
+        },
+        "salt_pepper_0.25": {
+          "mse_per_pixel": 0.06039013713598251,
+          "psnr_mean_per_image_db": 12.368764877319336,
+          "ssim_mean_per_image": 0.477522075176239,
+          "input_psnr_mean_per_image_db": 9.209293365478516,
+          "psnr_improvement_mean_per_image_db": 3.1594700813293457,
+          "input_ssim_mean_per_image": 0.24539543688297272
+        }
+      }
+    },
+    "conv_latent8": {
+      "latent_dim": 8,
+      "best_epoch": 48,
+      "best_validation_loss": 0.014782997079447012,
+      "training_minutes": 20.218733333333333,
+      "clean_test_mse_per_pixel": 0.014483306556940079,
+      "clean_test_psnr_mean_per_image_db": 19.529430389404297,
+      "clean_test_ssim_mean_per_image": 0.8636565208435059,
+      "per_digit_clean_mse": {
+        "0": 0.01295512542128563,
+        "1": 0.003213743679225445,
+        "2": 0.02071533538401127,
+        "3": 0.01769750379025936,
+        "4": 0.014012550003826618,
+        "5": 0.019285600632429123,
+        "6": 0.01326722651720047,
+        "7": 0.01057935506105423,
+        "8": 0.022950032725930214,
+        "9": 0.012224722653627396
+      },
+      "noisy": {
+        "gaussian_0.3": {
+          "mse_per_pixel": 0.04521830752491951,
+          "psnr_mean_per_image_db": 13.710139274597168,
+          "ssim_mean_per_image": 0.6331951022148132,
+          "input_psnr_mean_per_image_db": 13.32565975189209,
+          "psnr_improvement_mean_per_image_db": 0.3844807744026184,
+          "input_ssim_mean_per_image": 0.3071827292442322
+        },
+        "gaussian_0.5": {
+          "mse_per_pixel": 0.08318796753883362,
+          "psnr_mean_per_image_db": 10.984040260314941,
+          "ssim_mean_per_image": 0.4450455605983734,
+          "input_psnr_mean_per_image_db": 9.377464294433594,
+          "psnr_improvement_mean_per_image_db": 1.6065764427185059,
+          "input_ssim_mean_per_image": 0.21078617870807648
+        },
+        "gaussian_0.7": {
+          "mse_per_pixel": 0.1119932010769844,
+          "psnr_mean_per_image_db": 9.635065078735352,
+          "ssim_mean_per_image": 0.3536564111709595,
+          "input_psnr_mean_per_image_db": 7.424864768981934,
+          "psnr_improvement_mean_per_image_db": 2.2101995944976807,
+          "input_ssim_mean_per_image": 0.15154479444026947
+        },
+        "salt_pepper_0.05": {
+          "mse_per_pixel": 0.019748877733945847,
+          "psnr_mean_per_image_db": 17.618125915527344,
+          "ssim_mean_per_image": 0.8179112672805786,
+          "input_psnr_mean_per_image_db": 16.299861907958984,
+          "psnr_improvement_mean_per_image_db": 1.3182638883590698,
+          "input_ssim_mean_per_image": 0.5820556879043579
+        },
+        "salt_pepper_0.10": {
+          "mse_per_pixel": 0.028404071927070618,
+          "psnr_mean_per_image_db": 15.847017288208008,
+          "ssim_mean_per_image": 0.7508432865142822,
+          "input_psnr_mean_per_image_db": 13.222801208496094,
+          "psnr_improvement_mean_per_image_db": 2.6242177486419678,
+          "input_ssim_mean_per_image": 0.4145835041999817
+        },
+        "salt_pepper_0.25": {
+          "mse_per_pixel": 0.06243094429373741,
+          "psnr_mean_per_image_db": 12.294025421142578,
+          "ssim_mean_per_image": 0.5394365191459656,
+          "input_psnr_mean_per_image_db": 9.209293365478516,
+          "psnr_improvement_mean_per_image_db": 3.084731340408325,
+          "input_ssim_mean_per_image": 0.24539543688297272
+        }
+      }
+    },
+    "conv_latent16": {
+      "latent_dim": 16,
+      "best_epoch": 50,
+      "best_validation_loss": 0.007025871925613507,
+      "training_minutes": 25.419616666666666,
+      "clean_test_mse_per_pixel": 0.00688577676191926,
+      "clean_test_psnr_mean_per_image_db": 22.620929718017578,
+      "clean_test_ssim_mean_per_image": 0.9426556825637817,
+      "per_digit_clean_mse": {
+        "0": 0.00764802098274231,
+        "1": 0.001994738820940256,
+        "2": 0.00940183736383915,
+        "3": 0.007724842522293329,
+        "4": 0.006800208706408739,
+        "5": 0.008587997406721115,
+        "6": 0.0067927539348602295,
+        "7": 0.005197030026465654,
+        "8": 0.00996594037860632,
+        "9": 0.0056479270569980145
+      },
+      "noisy": {
+        "gaussian_0.3": {
+          "mse_per_pixel": 0.05169166252017021,
+          "psnr_mean_per_image_db": 13.030111312866211,
+          "ssim_mean_per_image": 0.5457035899162292,
+          "input_psnr_mean_per_image_db": 13.32565975189209,
+          "psnr_improvement_mean_per_image_db": -0.2955451011657715,
+          "input_ssim_mean_per_image": 0.3071827292442322
+        },
+        "gaussian_0.5": {
+          "mse_per_pixel": 0.10302476584911346,
+          "psnr_mean_per_image_db": 9.955219268798828,
+          "ssim_mean_per_image": 0.2919391691684723,
+          "input_psnr_mean_per_image_db": 9.377464294433594,
+          "psnr_improvement_mean_per_image_db": 0.5777556896209717,
+          "input_ssim_mean_per_image": 0.21078617870807648
+        },
+        "gaussian_0.7": {
+          "mse_per_pixel": 0.13251125812530518,
+          "psnr_mean_per_image_db": 8.832403182983398,
+          "ssim_mean_per_image": 0.20929081737995148,
+          "input_psnr_mean_per_image_db": 7.424864768981934,
+          "psnr_improvement_mean_per_image_db": 1.4075385332107544,
+          "input_ssim_mean_per_image": 0.15154479444026947
+        },
+        "salt_pepper_0.05": {
+          "mse_per_pixel": 0.01863434538245201,
+          "psnr_mean_per_image_db": 17.695716857910156,
+          "ssim_mean_per_image": 0.8243088126182556,
+          "input_psnr_mean_per_image_db": 16.299861907958984,
+          "psnr_improvement_mean_per_image_db": 1.3958548307418823,
+          "input_ssim_mean_per_image": 0.5820556879043579
+        },
+        "salt_pepper_0.10": {
+          "mse_per_pixel": 0.03429087996482849,
+          "psnr_mean_per_image_db": 14.928815841674805,
+          "ssim_mean_per_image": 0.6899940371513367,
+          "input_psnr_mean_per_image_db": 13.222801208496094,
+          "psnr_improvement_mean_per_image_db": 1.7060140371322632,
+          "input_ssim_mean_per_image": 0.4145835041999817
+        },
+        "salt_pepper_0.25": {
+          "mse_per_pixel": 0.08380239456892014,
+          "psnr_mean_per_image_db": 10.904052734375,
+          "ssim_mean_per_image": 0.3835297226905823,
+          "input_psnr_mean_per_image_db": 9.209293365478516,
+          "psnr_improvement_mean_per_image_db": 1.6947605609893799,
+          "input_ssim_mean_per_image": 0.24539543688297272
+        }
+      }
+    },
+    "conv_latent32": {
+      "latent_dim": 32,
+      "best_epoch": 50,
+      "best_validation_loss": 0.003343968644434092,
+      "training_minutes": 20.89716666666667,
+      "clean_test_mse_per_pixel": 0.0032696444541215897,
+      "clean_test_psnr_mean_per_image_db": 25.737821578979492,
+      "clean_test_ssim_mean_per_image": 0.9744127988815308,
+      "per_digit_clean_mse": {
+        "0": 0.003898478811606765,
+        "1": 0.0010738567216321826,
+        "2": 0.0040882183238863945,
+        "3": 0.0035130586475133896,
+        "4": 0.003134422469884157,
+        "5": 0.0038018501363694668,
+        "6": 0.0034511699341237545,
+        "7": 0.0024559879675507545,
+        "8": 0.004874954000115395,
+        "9": 0.0028160985093563795
+      },
+      "noisy": {
+        "gaussian_0.3": {
+          "mse_per_pixel": 0.05824976786971092,
+          "psnr_mean_per_image_db": 12.443168640136719,
+          "ssim_mean_per_image": 0.34136462211608887,
+          "input_psnr_mean_per_image_db": 13.32565975189209,
+          "psnr_improvement_mean_per_image_db": -0.8824885487556458,
+          "input_ssim_mean_per_image": 0.3071827292442322
+        },
+        "gaussian_0.5": {
+          "mse_per_pixel": 0.12325126677751541,
+          "psnr_mean_per_image_db": 9.134028434753418,
+          "ssim_mean_per_image": 0.17569208145141602,
+          "input_psnr_mean_per_image_db": 9.377464294433594,
+          "psnr_improvement_mean_per_image_db": -0.24343591928482056,
+          "input_ssim_mean_per_image": 0.21078617870807648
+        },
+        "gaussian_0.7": {
+          "mse_per_pixel": 0.17167240381240845,
+          "psnr_mean_per_image_db": 7.679802894592285,
+          "ssim_mean_per_image": 0.11937519162893295,
+          "input_psnr_mean_per_image_db": 7.424864768981934,
+          "psnr_improvement_mean_per_image_db": 0.2549387812614441,
+          "input_ssim_mean_per_image": 0.15154479444026947
+        },
+        "salt_pepper_0.05": {
+          "mse_per_pixel": 0.018316179513931274,
+          "psnr_mean_per_image_db": 17.719022750854492,
+          "ssim_mean_per_image": 0.7771402597427368,
+          "input_psnr_mean_per_image_db": 16.299861907958984,
+          "psnr_improvement_mean_per_image_db": 1.4191614389419556,
+          "input_ssim_mean_per_image": 0.5820556879043579
+        },
+        "salt_pepper_0.10": {
+          "mse_per_pixel": 0.03581796959042549,
+          "psnr_mean_per_image_db": 14.68025016784668,
+          "ssim_mean_per_image": 0.5653191208839417,
+          "input_psnr_mean_per_image_db": 13.222801208496094,
+          "psnr_improvement_mean_per_image_db": 1.4574493169784546,
+          "input_ssim_mean_per_image": 0.4145835041999817
+        },
+        "salt_pepper_0.25": {
+          "mse_per_pixel": 0.09592193365097046,
+          "psnr_mean_per_image_db": 10.265946388244629,
+          "ssim_mean_per_image": 0.24412080645561218,
+          "input_psnr_mean_per_image_db": 9.209293365478516,
+          "psnr_improvement_mean_per_image_db": 1.056652307510376,
+          "input_ssim_mean_per_image": 0.24539543688297272
+        }
+      }
+    },
+    "denoising_latent16": {
+      "latent_dim": 16,
+      "best_epoch": 50,
+      "best_validation_loss": 0.010840708336862577,
+      "training_minutes": 20.609166666666667,
+      "clean_test_mse_per_pixel": 0.007827077060937881,
+      "clean_test_psnr_mean_per_image_db": 21.908363342285156,
+      "clean_test_ssim_mean_per_image": 0.9285491108894348,
+      "per_digit_clean_mse": {
+        "0": 0.008602933958172798,
+        "1": 0.0024086805060505867,
+        "2": 0.010428959503769875,
+        "3": 0.008848548866808414,
+        "4": 0.007676182314753532,
+        "5": 0.009844156913459301,
+        "6": 0.00768268434330821,
+        "7": 0.00613548094406724,
+        "8": 0.011280972510576248,
+        "9": 0.006374992895871401
+      },
+      "noisy": {
+        "gaussian_0.3": {
+          "mse_per_pixel": 0.009359892457723618,
+          "psnr_mean_per_image_db": 20.93745231628418,
+          "ssim_mean_per_image": 0.9115878939628601,
+          "input_psnr_mean_per_image_db": 13.32565975189209,
+          "psnr_improvement_mean_per_image_db": 7.611795425415039,
+          "input_ssim_mean_per_image": 0.3071827292442322
+        },
+        "gaussian_0.5": {
+          "mse_per_pixel": 0.012753484770655632,
+          "psnr_mean_per_image_db": 19.46869468688965,
+          "ssim_mean_per_image": 0.879566490650177,
+          "input_psnr_mean_per_image_db": 9.377464294433594,
+          "psnr_improvement_mean_per_image_db": 10.091233253479004,
+          "input_ssim_mean_per_image": 0.21078617870807648
+        },
+        "gaussian_0.7": {
+          "mse_per_pixel": 0.022211307659745216,
+          "psnr_mean_per_image_db": 16.943937301635742,
+          "ssim_mean_per_image": 0.7884931564331055,
+          "input_psnr_mean_per_image_db": 7.424864768981934,
+          "psnr_improvement_mean_per_image_db": 9.519075393676758,
+          "input_ssim_mean_per_image": 0.15154479444026947
+        },
+        "salt_pepper_0.05": {
+          "mse_per_pixel": 0.008128142915666103,
+          "psnr_mean_per_image_db": 21.699283599853516,
+          "ssim_mean_per_image": 0.9259260892868042,
+          "input_psnr_mean_per_image_db": 16.299861907958984,
+          "psnr_improvement_mean_per_image_db": 5.399421691894531,
+          "input_ssim_mean_per_image": 0.5820556879043579
+        },
+        "salt_pepper_0.10": {
+          "mse_per_pixel": 0.008578706532716751,
+          "psnr_mean_per_image_db": 21.412771224975586,
+          "ssim_mean_per_image": 0.9216291904449463,
+          "input_psnr_mean_per_image_db": 13.222801208496094,
+          "psnr_improvement_mean_per_image_db": 8.189970016479492,
+          "input_ssim_mean_per_image": 0.4145835041999817
+        },
+        "salt_pepper_0.25": {
+          "mse_per_pixel": 0.011276249773800373,
+          "psnr_mean_per_image_db": 20.061498641967773,
+          "ssim_mean_per_image": 0.8955289125442505,
+          "input_psnr_mean_per_image_db": 9.209293365478516,
+          "psnr_improvement_mean_per_image_db": 10.852206230163574,
+          "input_ssim_mean_per_image": 0.24539543688297272
+        }
+      }
+    }
+  },
+  "vae": "not attempted",
+  "ai_assisted": true,
+  "vanilla_pca_variance_ratio": [
+    0.1994122713804245,
+    0.14796146750450134
+  ],
+  "conv_pca_variance_ratio": [
+    0.22702457010746002,
+    0.14816860854625702
+  ],
+  "comparison_notes": {
+    "lowest_clean_mse": "conv_latent16",
+    "largest_gaussian_0.5_psnr_improvement": "denoising_latent16"
+  },
+  "thresholds": {
+    "rubric_vanilla_conv_mse_below_0.01": {
+      "vanilla": true,
+      "conv": true
+    },
+    "target_vanilla_mse_below_0.015": true,
+    "target_conv_mse_below_0.010": true,
+    "rubric_psnr_improvement_above_5db": {
+      "vanilla_latent32": false,
+      "conv_latent16": false,
+      "denoising_latent16": true
+    },
+    "target_psnr_improvement_above_20db": {
+      "vanilla_latent32": false,
+      "conv_latent16": false,
+      "denoising_latent16": false
+    }
+  },
+  "storage_note": "784/latent_dim counts dimensions. A float32 latent uses latent_dim * 4 bytes. An 8-bit image uses 784 bytes. Those are different compression measures.",
+  "ssim_definition": "11x11 Gaussian window, sigma 1.5, K1 0.01, K2 0.03, data_range 1, per image then mean"
+}
